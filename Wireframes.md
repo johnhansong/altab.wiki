@@ -11,7 +11,10 @@
 
 
 ## User Profile Page
+### Collections tab toggle
 ![altab-User Home Collection drawio](https://github.com/user-attachments/assets/8f8d37a0-395c-417c-9a10-3a5a9d8e7fd1)
+
+### My Uploads tab toggle
 ![altab-User Home My Uploads drawio](https://github.com/user-attachments/assets/94ca5fce-c722-4695-a268-40ef07776f7c)
 
 
